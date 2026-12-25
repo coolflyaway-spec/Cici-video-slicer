@@ -1,0 +1,11 @@
+streamlit>=1.38.0
+openai>=1.40.0
+python-dotenv>=1.0.1
+funasr>=1.1.0
+modelscope>=1.18.0
+torch>=2.2.0
+torchaudio>=2.2.0
+pandas>=2.0.0
+pillow>=10.0.0
+numpy>=1.25.0
+jieba>=0.42.1
